@@ -1,6 +1,13 @@
 <h1 align="center">Hi 👋, I'm Colby Stapleton</h1>
 <h3 align="center">Business Analytics Student at Purdue University</h3>
 
+-About Me: 
+Degree: BS Business Analytics & Information Management
+Institution: Purdue University-Daniels School of Business
+Year: 2027
+
+Background: I I’m a Business Analytics senior at Purdue University, graduating in May 2027, with hands-on experience turning complex data into clear, actionable business strategies. I’m currently a Materials Management Intern at Subaru of Indiana Automotive, where I support operational efficiency and data-informed decision-making. Following graduation, I will be joining Toyota Material Handling as a Business Intelligence Analyst to continue applying my analytical skills. 
+
 - 🌱 I’m currently learning **AI for Business**
 
 - 📫 How to reach me **staplet7@purdue.edu**
