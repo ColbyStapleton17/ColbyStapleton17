@@ -11,6 +11,7 @@
 - Link: https://github.com/ColbyStapleton17/Spotify-Streaming-Predictability
 - Description: An analytical approach to what drives Spotify streams and how a record label can approach promotional decisions. 
 
+About Me
 - 🌱 I’m currently learning **AI for Business**
 
 - 📫 How to reach me **staplet7@purdue.edu**
