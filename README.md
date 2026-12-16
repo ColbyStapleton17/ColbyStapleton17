@@ -5,13 +5,15 @@
 |--------|-------------|------|
 | B.S. Business Analytics | Purdue University | 2026 |
 
-- Background: I’m a Business Analytics senior at Purdue University, graduating in May 2027, with hands-on experience turning complex data into clear, actionable business strategies. I’m currently a Materials Management Intern at Subaru of Indiana Automotive, where I support operational efficiency and data-informed decision-making. Following graduation, I will be joining Toyota Material Handling as a Business Intelligence Analyst to continue applying my analytical skills. 
+Background:
+I’m a Business Analytics senior at Purdue University, graduating in May 2027, with hands-on experience turning complex data into clear, actionable business strategies. I’m currently a Materials Management Intern at Subaru of Indiana Automotive, where I support operational efficiency and data-informed decision-making. Following graduation, I will be joining Toyota Material Handling as a Business Intelligence Analyst to continue applying my analytical skills. 
 
-- Key Project: Spotify Playlist Lever Planner
+ Key Project:
+- Name: Spotify Playlist Lever Planner
 - Link: https://github.com/ColbyStapleton17/Spotify-Streaming-Predictability
 - Description: An analytical approach to what drives Spotify streams and how a record label can approach promotional decisions. 
 
-About Me
+About Me:
 - 🌱 I’m currently learning **AI for Business**
 
 - 📫 How to reach me **staplet7@purdue.edu**
